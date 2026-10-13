@@ -1,64 +1,51 @@
-### Hi there 👋
+### Hi, I'm Ferdi 👋
 
-I started software development in 2008 with PHP and have since improved my skills in PHP and JavaScript. Over time, I gained experience with other languages like Python and Go, working on hobby projects to expand my knowledge. However, after discovering TypeScript, Node.js, and Laravel, I decided to focus on mastering PHP, JavaScript, and TypeScript while building projects using Node.js, Laravel, Express.js, Fastify, Next.js, and Web3.js.
+Senior full-stack developer from Gaziantep, Türkiye, focused on backend architecture for multi-tenant SaaS, AI agent systems and real-time platforms. I started coding with PHP in 2008 and have been building software professionally since 2018. These days I work mostly in Rust, PHP (Laravel), TypeScript and Python, in an agentic, spec-driven workflow (Claude Code, MCP) backed by automated tests and CI.
 
-Although I enjoy back-end development, my curiosity for front-end technologies led me to explore and improve my skills in Alpine.js, jQuery, React.js, Vue.js, Tailwind CSS, and Bootstrap. Additionally, I have experience with blockchain-related front-end technologies such as Ethers.js, Web3.js, and Sign-In with Ethereum (SIWE) authentication.
+[ferdiunal.tr](https://ferdiunal.tr) · [LinkedIn](https://linkedin.com/in/funal) · [mail@ferdiunal.tr](mailto:mail@ferdiunal.tr) · Open to remote work
 
+## What I'm building
 
+My own products, all in development:
 
-## OPEN SOURCE PROJECTS
-* [soketi-rs](https://github.com/ferdiunal/soketi.rs) 🆕 
+- **Dossia**: a model-agnostic agentic reporting SaaS that turns spreadsheets and connected databases into evidence-grounded reports. Every figure is computed in Python or ClickHouse, never by the LLM. (Python, FastAPI, LangGraph, ClickHouse, React)
+- **Open Play**: a self-hostable game backend in Rust that serves REST, gRPC and WebSocket from a deterministic domain core, with a type-safe TypeScript client SDK. It will be open-sourced.
+- **Shopilens**: a multi-tenant e-commerce SaaS with integrations for marketplaces (Trendyol, Hepsiburada, Etsy, Shopify…), e-invoicing, shipping carriers and payment providers. v2 is a Rust rewrite.
 
-    High-performance, Pusher-compatible WebSocket server written in Rust with support for public, private, and presence channels
-  
-* [kuzgun-chat-backend](https://github.com/ferdiunal/kuzgun-chat-backend)
+## Open source
 
-    Kuzgun chat uygulaması için Go (Golang) ile geliştirilmiş backend servisi. Bu proje; kullanıcı yönetimi, mesajlaşma ve kişi listesi gibi temel fonksiyonları sağlayan bir API sunar.
-  
-* [panel.go](https://github.com/ferdiunal/panel.go)
+**Rust & Go**
 
-    Panel.go, Go (Golang) projelerinizde hızlı, tip güvenli ve yönetilebilir admin panelleri oluşturmanız için tasarlanmış modern bir SDK'dır.
-  
-* [ui-avatar](https://github.com/ferdiunal/ui-avatar)
+- [soketi.rs](https://github.com/ferdiunal/soketi.rs): Pusher-compatible WebSocket server in Rust with public, private and presence channels, Redis scaling and Prometheus metrics. Published on crates.io.
+- [panel.go](https://github.com/ferdiunal/panel.go): Go admin-panel framework and CLI that generates CRUD APIs and OpenAPI from resource definitions.
+- [kuzgun-chat-backend](https://github.com/ferdiunal/kuzgun-chat-backend): Go backend for the Kuzgun chat app, with user management, contacts and real-time messaging.
+- [ui-avatar](https://github.com/ferdiunal/ui-avatar): small Go service that generates avatar images, inspired by UI Avatars.
 
-    https://ui-avatar.com'dan esinlenerek go dilinde yazılmıştır.
-  
-* [kuzgun-chat-app](https://github.com/ferdiunal/kuzgun-chat-app)
+**TypeScript & React**
 
-    Kuzgun, React Native (Expo) ve Go kullanılarak geliştirilmiş bir mobil sohbet uygulamasıdır. Temel mesajlaşma işlevlerinin yanı sıra kullanıcıların çevrimiçi durumlarını takip etme özelliğine sahiptir.
-  
-* [Laravel Translator](https://github.com/ferdiunal/laravel-translator)
-  
-    A powerful and flexible translation package for Laravel applications that supports multiple translation services including OpenAI, DeepL, Google Translate, and NLPCloud.
-  
-* [Nova Editable Field](https://github.com/ferdiunal/nova-editable-field)
+- [refine-shadcn](https://github.com/ferdiunal/refine-shadcn): shadcn/ui theme integration for the refine.dev admin framework.
+- [kuzgun-chat-app](https://github.com/ferdiunal/kuzgun-chat-app): React Native (Expo) chat app for the Kuzgun backend, with real-time messaging and online presence.
+- [refinedev-shadcn-ui](https://github.com/ferdiunal/refinedev-shadcn-ui): the earlier, now archived version of refine-shadcn.
 
-    The purpose of this Laravel Nova Field is to allow easy updates to records within tables. So far, I haven't tested it with third-party components. It's very easy to use and can be seamlessly integrated with form fields and BelongsTo fields.
+**Laravel & PHP**
 
-* [Nova Shield](https://github.com/ferdiunal/nova-shield)
+- [larapanda](https://github.com/ferdiunal/larapanda): type-safe Lightpanda SDK for Laravel and PHP, with named instances, CLI/Docker runtime resolution and MCP integration.
+- [laravel-ai-router](https://github.com/ferdiunal/laravel-ai-router): Laravel AI SDK text provider that routes prompts across provider keys and free models, with failover, rate limits and usage analytics.
+- [php-firepdf](https://github.com/ferdiunal/php-firepdf): PHP/Laravel FFI bridge for pdf-inspector, with PDF classification, text extraction and Laravel AI SDK tools.
+- [laravel-translator](https://github.com/ferdiunal/laravel-translator): translation package for Laravel that supports OpenAI, DeepL, Google Translate and NLPCloud.
+- [filament-crm](https://github.com/ferdiunal/filament-crm): modular, multi-tenant CRM built with Laravel and Filament.
+- Laravel Nova packages:
+  - [Nova Shield](https://github.com/ferdiunal/nova-shield): permission management for Nova resources with Spatie Permission.
+  - [Nova Settings](https://github.com/ferdiunal/nova-settings): a Nova interface for Spatie's settings package.
+  - [Nova Editable Field](https://github.com/ferdiunal/nova-editable-field): inline record updates in Nova tables, including BelongsTo fields.
+  - [Laravel Nova Media Field](https://github.com/ferdiunal/laravel-nova-media-field): Spatie Media Library integration for Nova.
+  - [Nova Password Confirm Modal](https://github.com/ferdiunal/nova-password-confirm-modal): password confirmation before revealing encrypted, cast-managed data.
+  - [Nova Translations](https://github.com/ferdiunal/nova-translations): translation key and language file management on top of spatie/laravel-translation-loader, with pluggable translation services.
 
-    Nova Shield simplifies permission management for your Laravel Nova resources using Spatie Permission. Easily grant or revoke access to specific resources and actions, streamlining your workflow and improving security.
+## Tech stack
 
-* [Nova Settings](https://github.com/ferdiunal/nova-settings)
-
-    This package provides an interface for Spatie's settings package in Laravel Nova. It allows you to easily manage your application's configuration settings.
-  
-* [Laravel Nova Media Field](https://github.com/ferdiunal/laravel-nova-media-field)
-
-    This package integrates Spatie's Media Library package with Laravel Nova, allowing you to manage and organize your media files efficiently.
-  
-* [Nova Password Confirm Modal](https://github.com/ferdiunal/nova-password-confirm-modal)
-    
-    This package provides a Nova field that controls the accessibility of encrypted data in the database and is managed by model casts. It ensures that your sensitive data is securely stored.
-* [Nova Translations](https://github.com/ferdiunal/nova-translations)
-
-  This package allows you to find and manage the translation keys and language files in your project using the spatie/laravel-translation-loader package. By default, it includes free translation tools such as Google Translate, Bing Translate, and MyMemory Translate, as well as paid tools that offer a certain amount of free usage, such as DeepL Translate and NLPCloud Translate. You can optionally add different translation tools.
-
-* [filament-crm](https://github.com/ferdiunal/filament-crm)
-  
-  Utilizing the Laravel Framework and Filament TallKit, a modular CRM application has been developed based on multi-tenancy.
-  
-* [refine-shadcn](https://github.com/ferdiunal/refine-shadcn) 
-* [refindev-shadcn-ui](https://github.com/ferdiunal/refinedev-shadcn-ui) [DEPRECATED]
-  
-  This package is a theme integration for refine.dev built using ui.shadcn.
+- **Languages:** Rust, PHP, TypeScript, Python, Go, SQL
+- **Backend:** axum, tokio, sqlx, tonic/gRPC · Laravel (Octane, Horizon, Inertia, Nova) · Bun/Node.js (Hono, Fastify) · FastAPI
+- **AI:** LangGraph, deepagents, RAG (pgvector, hybrid search, rerank), MCP servers, LiteLLM, Langfuse
+- **Data & infra:** PostgreSQL, ClickHouse, Redis, BullMQ, PgBouncer, Docker, GitHub Actions, OpenTelemetry
+- **Frontend:** React 19, Vue 3, Astro, Tailwind CSS, shadcn/ui
