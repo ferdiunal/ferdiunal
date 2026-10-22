@@ -1,8 +1,10 @@
-### Hi, I'm Ferdi 👋
+## Ferdi Ünal
 
-Senior full-stack developer from Gaziantep, Türkiye, focused on backend architecture for multi-tenant SaaS, AI agent systems and real-time platforms. I started coding with PHP in 2008 and have been building software professionally since 2018. These days I work mostly in Rust, PHP (Laravel), TypeScript and Python, in an agentic, spec-driven workflow (Claude Code, MCP) backed by automated tests and CI.
+**Senior Full-Stack Developer** · Backend architecture for multi-tenant SaaS, AI agent systems and real-time platforms
 
-[ferdiunal.tr](https://ferdiunal.tr) · [LinkedIn](https://linkedin.com/in/funal) · [mail@ferdiunal.tr](mailto:mail@ferdiunal.tr) · Open to remote work
+I design and build the backends of SaaS products: tenant isolation, AI agents grounded in real data, and real-time services that scale horizontally. I work mostly in Rust, PHP (Laravel), TypeScript and Python, in an agentic, spec-driven workflow (Claude Code, MCP) backed by automated tests and CI. Based in Gaziantep, Türkiye, and open to remote work.
+
+[ferdiunal.tr](https://ferdiunal.tr) · [LinkedIn](https://linkedin.com/in/funal) · [mail@ferdiunal.tr](mailto:mail@ferdiunal.tr) · [Sponsor my open source](https://github.com/sponsors/ferdiunal)
 
 ## What I'm building
 
