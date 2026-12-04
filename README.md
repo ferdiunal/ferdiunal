@@ -51,3 +51,5 @@ My own products, all in development:
 - **AI:** LangGraph, deepagents, RAG (pgvector, hybrid search, rerank), MCP servers, LiteLLM, Langfuse
 - **Data & infra:** PostgreSQL, ClickHouse, Redis, BullMQ, PgBouncer, Docker, GitHub Actions, OpenTelemetry
 - **Frontend:** React 19, Vue 3, Astro, Tailwind CSS, shadcn/ui
+
+[![@ferdiunal's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=ferdiunal&theme=0)](https://git-wrapped.com/2026/ferdiunal)
